@@ -1,7 +1,6 @@
-// `TryFrom` is a simple and safe type conversion that may fail in a controlled
-// way under some circumstances. Basically, this is the same as `From`. The main
-// difference is that this should return a `Result` type instead of the target
-// type itself. You can read more about it in the documentation:
+// `TryFrom`은 일부 상황에서 제어된 방식으로 실패할 수 있는 단순하고 안전한 타입
+// 변환입니다. 기본적으로 `From`과 같지만 대상 타입 자체가 아닌 `Result` 타입을
+// 반환한다는 점이 가장 큰 차이입니다. 자세한 내용은 다음 문서를 참고하세요.
 // https://doc.rust-lang.org/std/convert/trait.TryFrom.html
 
 #![allow(clippy::useless_vec)]
@@ -14,32 +13,32 @@ struct Color {
     blue: u8,
 }
 
-// We will use this error type for the `TryFrom` conversions.
+// `TryFrom` 변환에 사용할 에러 타입입니다.
 #[derive(Debug, PartialEq)]
 enum IntoColorError {
-    // Incorrect length of slice
+    // 잘못된 슬라이스 길이
     BadLen,
-    // Integer conversion error
+    // 정수 변환 에러
     IntConversion,
 }
 
-// TODO: Tuple implementation.
-// Correct RGB color values must be integers in the 0..=255 range.
+// TODO: 튜플 구현입니다.
+// 올바른 RGB 색상 값은 0..=255 범위의 정수여야 합니다.
 impl TryFrom<(i16, i16, i16)> for Color {
     type Error = IntoColorError;
 
     fn try_from(tuple: (i16, i16, i16)) -> Result<Self, Self::Error> {}
 }
 
-// TODO: Array implementation.
+// TODO: 배열 구현입니다.
 impl TryFrom<[i16; 3]> for Color {
     type Error = IntoColorError;
 
     fn try_from(arr: [i16; 3]) -> Result<Self, Self::Error> {}
 }
 
-// TODO: Slice implementation.
-// This implementation needs to check the slice length.
+// TODO: 슬라이스 구현입니다.
+// 이 구현에서는 슬라이스 길이를 검사해야 합니다.
 impl TryFrom<&[i16]> for Color {
     type Error = IntoColorError;
 
@@ -47,19 +46,19 @@ impl TryFrom<&[i16]> for Color {
 }
 
 fn main() {
-    // Using the `try_from` function.
+    // `try_from` 함수를 사용합니다.
     let c1 = Color::try_from((183, 65, 14));
     println!("{c1:?}");
 
-    // Since `TryFrom` is implemented for `Color`, we can use `TryInto`.
+    // `Color`에 `TryFrom`이 구현되어 있으므로 `TryInto`를 사용할 수 있습니다.
     let c2: Result<Color, _> = [183, 65, 14].try_into();
     println!("{c2:?}");
 
     let v = vec![183, 65, 14];
-    // With slice we should use the `try_from` function
+    // 슬라이스에는 `try_from` 함수를 사용해야 합니다.
     let c3 = Color::try_from(&v[..]);
     println!("{c3:?}");
-    // or put the slice within round brackets and use `try_into`.
+    // 또는 슬라이스를 소괄호로 감싸고 `try_into`를 사용합니다.
     let c4: Result<Color, _> = (&v[..]).try_into();
     println!("{c4:?}");
 }

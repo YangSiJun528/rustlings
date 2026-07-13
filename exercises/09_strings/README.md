@@ -1,9 +1,9 @@
-# Strings
+# 문자열
 
-Rust has two string types, a string slice (`&str`) and an owned string (`String`).
-We're not going to dictate when you should use which one, but we'll show you how
-to identify and create them, as well as use them.
+Rust에는 문자열 슬라이스(`&str`)와 소유권을 갖는 문자열(`String`), 두 가지 문자열 타입이
+있습니다. 어느 상황에 어떤 타입을 써야 하는지 정해 주지는 않지만, 두 타입을 식별하고
+생성하고 사용하는 방법을 보여 드립니다.
 
-## Further information
+## 더 알아보기
 
-- [Strings](https://doc.rust-lang.org/book/ch08-02-strings.html)
+- [문자열에 UTF-8 텍스트 저장하기](https://doc.rust-kr.org/ch08-02-strings.html)

@@ -1,12 +1,12 @@
-// TODO: We sometimes encourage you to keep trying things on a given exercise
-// even after you already figured it out. If you got everything working and feel
-// ready for the next exercise, enter `n` in the terminal.
+// TODO: 연습문제를 이미 해결했더라도 이것저것 계속 시도해 보기를 권할 때가 있습니다.
+// 모든 것이 제대로 동작하고 다음 연습문제로 넘어갈 준비가 되었다면 터미널에 `n`을
+// 입력하세요.
 //
-// The exercise file will be reloaded when you change one of the lines below!
-// Try adding a new `println!` and check the updated output in the terminal.
+// 아래 줄 가운데 하나를 변경하면 연습문제 파일을 다시 불러옵니다!
+// 새로운 `println!`을 추가하고 터미널에서 바뀐 출력을 확인해 보세요.
 
 fn main() {
-    println!(r#"       Welcome to...                      "#);
+    println!(r#"       다음에 오신 것을 환영합니다...       "#);
     println!(r#"                 _   _ _                  "#);
     println!(r#"  _ __ _   _ ___| |_| (_)_ __   __ _ ___  "#);
     println!(r#" | '__| | | / __| __| | | '_ \ / _` / __| "#);
@@ -14,11 +14,11 @@ fn main() {
     println!(r#" |_|   \__,_|___/\__|_|_|_| |_|\__, |___/ "#);
     println!(r#"                               |___/      "#);
     println!();
-    println!("This exercise compiles successfully. The remaining exercises contain a compiler");
-    println!("or logic error. The central concept behind Rustlings is to fix these errors and");
-    println!("solve the exercises. Good luck!");
+    println!("이 연습문제는 성공적으로 컴파일됩니다. 나머지 연습문제에는 컴파일 에러나");
+    println!("논리 에러가 있습니다. 이러한 에러를 고쳐 연습문제를 푸는 것이 Rustlings의");
+    println!("핵심입니다. 잘 해내시길 바랍니다!");
     println!();
-    println!("The file of this exercise is `exercises/00_intro/intro1.rs`. Have a look!");
-    println!("The current exercise path will be always shown under the progress bar.");
-    println!("You can click on the path to open the exercise file in your editor.");
+    println!("이 연습문제의 파일은 `exercises/00_intro/intro1.rs`입니다. 살펴보세요!");
+    println!("현재 연습문제의 경로는 항상 진행률 표시줄 아래에 표시됩니다.");
+    println!("경로를 클릭하면 편집기에서 연습문제 파일을 열 수 있습니다.");
 }

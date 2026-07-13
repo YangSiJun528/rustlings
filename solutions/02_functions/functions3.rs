@@ -1,10 +1,4 @@
-fn call_me(num: u8) {
-    for i in 0..num {
-        println!("Ring! Call number {}", i + 1);
-    }
-}
-
 fn main() {
-    // `call_me` expects an argument.
-    call_me(5);
+    // 이 해답 파일은 수정하지 마세요!
+    // 연습문제를 완료하면 내용이 자동으로 채워집니다.
 }

@@ -1,15 +1,15 @@
 struct ColorRegularStruct {
-    // TODO: Add the fields that the test `regular_structs` expects.
-    // What types should the fields have? What are the minimum and maximum values for RGB colors?
+    // TODO: `regular_structs` 테스트가 기대하는 필드를 추가하세요.
+    // 필드의 타입은 무엇이어야 할까요? RGB 색상의 최솟값과 최댓값은 얼마일까요?
 }
 
-struct ColorTupleStruct(/* TODO: Add the fields that the test `tuple_structs` expects */);
+struct ColorTupleStruct(/* TODO: `tuple_structs` 테스트가 기대하는 필드를 추가하세요 */);
 
 #[derive(Debug)]
 struct UnitStruct;
 
 fn main() {
-    // You can optionally experiment here.
+    // 원한다면 여기서 코드를 실험해 보세요.
 }
 
 #[cfg(test)]
@@ -18,7 +18,7 @@ mod tests {
 
     #[test]
     fn regular_structs() {
-        // TODO: Instantiate a regular struct.
+        // TODO: 일반 구조체의 인스턴스를 만드세요.
         // let green =
 
         assert_eq!(green.red, 0);
@@ -28,7 +28,7 @@ mod tests {
 
     #[test]
     fn tuple_structs() {
-        // TODO: Instantiate a tuple struct.
+        // TODO: 튜플 구조체의 인스턴스를 만드세요.
         // let green =
 
         assert_eq!(green.0, 0);
@@ -38,7 +38,7 @@ mod tests {
 
     #[test]
     fn unit_structs() {
-        // TODO: Instantiate a unit struct.
+        // TODO: 유닛 구조체의 인스턴스를 만드세요.
         // let unit_struct =
         let message = format!("{unit_struct:?}s are fun!");
 

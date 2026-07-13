@@ -18,13 +18,13 @@ struct OtherStruct;
 impl SomeTrait for OtherStruct {}
 impl OtherTrait for OtherStruct {}
 
-// TODO: Fix the compiler error by only changing the signature of this function.
+// TODO: 이 함수의 시그니처만 변경하여 컴파일러 에러를 고치세요.
 fn some_func(item: ???) -> bool {
     item.some_function() && item.other_function()
 }
 
 fn main() {
-    // You can optionally experiment here.
+    // 원한다면 여기서 코드를 실험해 보세요.
 }
 
 #[cfg(test)]

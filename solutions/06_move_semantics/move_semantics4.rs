@@ -1,19 +1,4 @@
 fn main() {
-    // You can optionally experiment here.
-}
-
-#[cfg(test)]
-mod tests {
-    #[test]
-    fn move_semantics4() {
-        let mut x = Vec::new();
-        let y = &mut x;
-        // `y` used here.
-        y.push(42);
-        // The mutable reference `y` is not used anymore,
-        // therefore a new reference can be created.
-        let z = &mut x;
-        z.push(13);
-        assert_eq!(x, [42, 13]);
-    }
+    // 이 해답 파일은 수정하지 마세요!
+    // 연습문제를 완료하면 내용이 자동으로 채워집니다.
 }

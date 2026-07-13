@@ -1,5 +1,4 @@
 fn main() {
-    // Congratulations, you finished the first exercise 🎉
-    // As an introduction to Rustlings, the first exercise only required
-    // entering `n` in the terminal to go to the next exercise.
+    // 이 해답 파일은 수정하지 마세요!
+    // 연습문제를 완료하면 내용이 자동으로 채워집니다.
 }

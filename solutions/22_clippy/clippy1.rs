@@ -1,17 +1,4 @@
-// The Clippy tool is a collection of lints to analyze your code so you can
-// catch common mistakes and improve your Rust code.
-//
-// For these exercises, the code will fail to compile when there are Clippy
-// warnings. Check Clippy's suggestions from the output to solve the exercise.
-
-use std::f32::consts::PI;
-
 fn main() {
-    // Use the more accurate `PI` constant.
-    let pi = PI;
-    let radius: f32 = 5.0;
-
-    let area = pi * radius.powi(2);
-
-    println!("The area of a circle with radius {radius:.2} is {area:.5}");
+    // 이 해답 파일은 수정하지 마세요!
+    // 연습문제를 완료하면 내용이 자동으로 채워집니다.
 }

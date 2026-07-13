@@ -2,25 +2,24 @@ fn vec_loop(input: &[i32]) -> Vec<i32> {
     let mut output = Vec::new();
 
     for element in input {
-        // TODO: Multiply each element in the `input` slice by 2 and push it to
-        // the `output` vector.
+        // TODO: `input` 슬라이스의 각 원소에 2를 곱하여 `output` 벡터에
+        // 추가하세요.
     }
 
     output
 }
 
 fn vec_map_example(input: &[i32]) -> Vec<i32> {
-    // An example of collecting a vector after mapping.
-    // We map each element of the `input` slice to its value plus 1.
-    // If the input is `[1, 2, 3]`, the output is `[2, 3, 4]`.
+    // 매핑한 뒤 벡터로 수집하는 예제입니다.
+    // `input` 슬라이스의 각 원소에 1을 더한 값으로 매핑합니다.
+    // 입력이 `[1, 2, 3]`이면 출력은 `[2, 3, 4]`입니다.
     input.iter().map(|element| element + 1).collect()
 }
 
 fn vec_map(input: &[i32]) -> Vec<i32> {
-    // TODO: Here, we also want to multiply each element in the `input` slice
-    // by 2, but with iterator mapping instead of manually pushing into an empty
-    // vector.
-    // See the example in the function `vec_map_example` above.
+    // TODO: 여기서도 `input` 슬라이스의 각 원소에 2를 곱합니다. 다만 빈 벡터에
+    // 직접 추가하는 대신 반복자로 매핑하세요.
+    // 위의 `vec_map_example` 함수에 있는 예제를 참고하세요.
     input
         .iter()
         .map(|element| {
@@ -30,7 +29,7 @@ fn vec_map(input: &[i32]) -> Vec<i32> {
 }
 
 fn main() {
-    // You can optionally experiment here.
+    // 원한다면 여기서 코드를 실험해 보세요.
 }
 
 #[cfg(test)]

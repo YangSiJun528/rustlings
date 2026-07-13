@@ -1,15 +1,4 @@
-#![allow(clippy::needless_late_init)]
-
 fn main() {
-    // Reading uninitialized variables isn't allowed in Rust!
-    // Therefore, we need to assign a value first.
-    let x: i32 = 42;
-
-    println!("Number {x}");
-
-    // It is possible to declare a variable and initialize it later.
-    // But it can't be used before initialization.
-    let y: i32;
-    y = 42;
-    println!("Number {y}");
+    // 이 해답 파일은 수정하지 마세요!
+    // 연습문제를 완료하면 내용이 자동으로 채워집니다.
 }

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Rustlings 한국어 번역"
+  short_description: "Rustlings 한국어 번역의 출처·모델·보안을 검증"
+  default_prompt: "Use $translate-rustlings-ko to translate or synchronize the selected Rustlings exercises into Korean with source, model, and security checks."

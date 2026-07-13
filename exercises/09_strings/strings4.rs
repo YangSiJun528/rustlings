@@ -1,4 +1,4 @@
-// Calls of this function should be replaced with calls of `string_slice` or `string`.
+// 이 함수 호출을 `string_slice` 또는 `string` 호출로 바꿔야 합니다.
 fn placeholder() {}
 
 fn string_slice(arg: &str) {
@@ -9,9 +9,9 @@ fn string(arg: String) {
     println!("{arg}");
 }
 
-// TODO: Here are a bunch of values - some are `String`, some are `&str`.
-// Your task is to replace `placeholder(…)` with either `string_slice(…)`
-// or `string(…)` depending on what you think each value is.
+// TODO: 아래 값 가운데 일부는 `String`이고 일부는 `&str`입니다.
+// 각 값의 타입을 판단하여 `placeholder(…)`를 `string_slice(…)` 또는
+// `string(…)`으로 바꾸세요.
 fn main() {
     placeholder("blue");
 
@@ -25,8 +25,8 @@ fn main() {
 
     placeholder(format!("Interpolation {}", "Station"));
 
-    // WARNING: This is byte indexing, not character indexing.
-    // Character indexing can be done using `s.chars().nth(INDEX)`.
+    // 경고: 문자 인덱싱이 아니라 바이트 인덱싱입니다.
+    // 문자 인덱싱에는 `s.chars().nth(INDEX)`를 사용할 수 있습니다.
     placeholder(&String::from("abc")[0..1]);
 
     placeholder("  hello there ".trim());

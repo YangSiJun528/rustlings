@@ -1,15 +1,4 @@
-// Added semicolons to separate the macro arms.
-#[rustfmt::skip]
-macro_rules! my_macro {
-    () => {
-        println!("Check out my macro!");
-    };
-    ($val:expr) => {
-        println!("Look at this other macro: {}", $val);
-    };
-}
-
 fn main() {
-    my_macro!();
-    my_macro!(7777);
+    // 이 해답 파일은 수정하지 마세요!
+    // 연습문제를 완료하면 내용이 자동으로 채워집니다.
 }

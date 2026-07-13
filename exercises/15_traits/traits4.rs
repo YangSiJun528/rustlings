@@ -10,13 +10,13 @@ struct OtherSoftware;
 impl Licensed for SomeSoftware {}
 impl Licensed for OtherSoftware {}
 
-// TODO: Fix the compiler error by only changing the signature of this function.
+// TODO: 이 함수의 시그니처만 변경하여 컴파일러 에러를 고치세요.
 fn compare_license_types(software1: ???, software2: ???) -> bool {
     software1.licensing_info() == software2.licensing_info()
 }
 
 fn main() {
-    // You can optionally experiment here.
+    // 원한다면 여기서 코드를 실험해 보세요.
 }
 
 #[cfg(test)]

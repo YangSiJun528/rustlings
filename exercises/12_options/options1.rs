@@ -1,13 +1,13 @@
-// This function returns how much ice cream there is left in the fridge.
-// If it's before 22:00 (24-hour system), then 5 scoops are left. At 22:00,
-// someone eats it all, so no ice cream is left (value 0). Return `None` if
-// `hour_of_day` is higher than 23.
+// 이 함수는 냉장고에 아이스크림이 얼마나 남았는지 반환합니다.
+// 24시간제 기준 22시 전에는 5스쿱이 남아 있습니다. 22시가 되면 누군가 모두
+// 먹으므로 하나도 남지 않습니다(값 0). `hour_of_day`가 23보다 크면 `None`을
+// 반환하세요.
 fn maybe_ice_cream(hour_of_day: u16) -> Option<u16> {
-    // TODO: Complete the function body.
+    // TODO: 함수 본문을 완성하세요.
 }
 
 fn main() {
-    // You can optionally experiment here.
+    // 원한다면 여기서 코드를 실험해 보세요.
 }
 
 #[cfg(test)]
@@ -16,11 +16,10 @@ mod tests {
 
     #[test]
     fn raw_value() {
-        // TODO: Fix this test. How do you get the value contained in the
-        // Option?
+        // TODO: 이 테스트를 고치세요. Option에 들어 있는 값은 어떻게 얻을까요?
         let ice_creams = maybe_ice_cream(12);
 
-        assert_eq!(ice_creams, 5); // Don't change this line.
+        assert_eq!(ice_creams, 5); // 이 줄은 변경하지 마세요.
     }
 
     #[test]

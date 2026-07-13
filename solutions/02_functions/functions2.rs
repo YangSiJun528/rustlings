@@ -1,11 +1,4 @@
-// The type of function arguments must be annotated.
-// Added the type annotation `u64`.
-fn call_me(num: u64) {
-    for i in 0..num {
-        println!("Ring! Call number {}", i + 1);
-    }
-}
-
 fn main() {
-    call_me(3);
+    // 이 해답 파일은 수정하지 마세요!
+    // 연습문제를 완료하면 내용이 자동으로 채워집니다.
 }

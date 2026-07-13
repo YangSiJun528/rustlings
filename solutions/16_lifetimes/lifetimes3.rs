@@ -1,18 +1,4 @@
-// Lifetimes are also needed when structs hold references.
-
-struct Book<'a> {
-    //     ^^^^ added a lifetime annotation
-    author: &'a str,
-    //       ^^
-    title: &'a str,
-    //      ^^
-}
-
 fn main() {
-    let book = Book {
-        author: "George Orwell",
-        title: "1984",
-    };
-
-    println!("{} by {}", book.title, book.author);
+    // 이 해답 파일은 수정하지 마세요!
+    // 연습문제를 완료하면 내용이 자동으로 채워집니다.
 }

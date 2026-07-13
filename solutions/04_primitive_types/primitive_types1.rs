@@ -1,11 +1,4 @@
 fn main() {
-    let is_morning = true;
-    if is_morning {
-        println!("Good morning!");
-    }
-
-    let is_evening = !is_morning;
-    if is_evening {
-        println!("Good evening!");
-    }
+    // 이 해답 파일은 수정하지 마세요!
+    // 연습문제를 완료하면 내용이 자동으로 채워집니다.
 }

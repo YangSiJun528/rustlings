@@ -1,8 +1,6 @@
-// This is similar to the previous `from_into` exercise. But this time, we'll
-// implement `FromStr` and return errors instead of falling back to a default
-// value. Additionally, upon implementing `FromStr`, you can use the `parse`
-// method on strings to generate an object of the implementor type. You can read
-// more about it in the documentation:
+// 이전 `from_into` 연습문제와 비슷하지만 이번에는 `FromStr`을 구현하고 기본값으로
+// 대체하는 대신 에러를 반환합니다. 또한 `FromStr`을 구현하면 문자열의 `parse`
+// 메서드로 구현체 타입의 객체를 만들 수 있습니다. 자세한 내용은 다음 문서를 참고하세요.
 // https://doc.rust-lang.org/std/str/trait.FromStr.html
 
 use std::num::ParseIntError;
@@ -14,30 +12,28 @@ struct Person {
     age: u8,
 }
 
-// We will use this error type for the `FromStr` implementation.
+// `FromStr` 구현에 사용할 에러 타입입니다.
 #[derive(Debug, PartialEq)]
 enum ParsePersonError {
-    // Incorrect number of fields
+    // 잘못된 필드 개수
     BadLen,
-    // Empty name field
+    // 빈 이름 필드
     NoName,
-    // Wrapped error from parse::<u8>()
+    // parse::<u8>()에서 나온 에러를 감싼 값
     ParseInt(ParseIntError),
 }
 
-// TODO: Complete this `FromStr` implementation to be able to parse a `Person`
-// out of a string in the form of "Mark,20".
-// Note that you'll need to parse the age component into a `u8` with something
-// like `"4".parse::<u8>()`.
+// TODO: "Mark,20" 형식의 문자열에서 `Person`을 파싱할 수 있도록 이 `FromStr`
+// 구현을 완성하세요. `"4".parse::<u8>()` 같은 코드로 나이 부분을 `u8`로
+// 파싱해야 합니다.
 //
-// Steps:
-// 1. Split the given string on the commas present in it.
-// 2. If the split operation returns less or more than 2 elements, return the
-//    error `ParsePersonError::BadLen`.
-// 3. Use the first element from the split operation as the name.
-// 4. If the name is empty, return the error `ParsePersonError::NoName`.
-// 5. Parse the second element from the split operation into a `u8` as the age.
-// 6. If parsing the age fails, return the error `ParsePersonError::ParseInt`.
+// 단계:
+// 1. 주어진 문자열을 쉼표로 나누세요.
+// 2. 나눈 결과가 2개보다 적거나 많으면 `ParsePersonError::BadLen` 에러를 반환하세요.
+// 3. 나눈 결과의 첫 번째 원소를 이름으로 사용하세요.
+// 4. 이름이 비어 있으면 `ParsePersonError::NoName` 에러를 반환하세요.
+// 5. 두 번째 원소를 나이인 `u8`로 파싱하세요.
+// 6. 나이 파싱에 실패하면 `ParsePersonError::ParseInt` 에러를 반환하세요.
 impl FromStr for Person {
     type Err = ParsePersonError;
 

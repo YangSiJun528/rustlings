@@ -1,18 +1,13 @@
-// Say we're writing a game where you can buy items with tokens. All items cost
-// 5 tokens, and whenever you purchase items there is a processing fee of 1
-// token. A player of the game will type in how many items they want to buy, and
-// the `total_cost` function will calculate the total cost of the items. Since
-// the player typed in the quantity, we get it as a string. They might have
-// typed anything, not just numbers!
+// 토큰으로 아이템을 사는 게임을 만든다고 합시다. 모든 아이템의 가격은 5토큰이고,
+// 구매할 때마다 처리 수수료 1토큰이 붙습니다. 플레이어가 사고 싶은 아이템 수를
+// 입력하면 `total_cost` 함수가 총비용을 계산합니다. 수량은 플레이어가 입력하므로
+// 문자열로 받습니다. 숫자가 아닌 값을 입력했을 수도 있습니다!
 //
-// Right now, this function isn't handling the error case at all. What we want
-// to do is: If we call the `total_cost` function on a string that is not a
-// number, that function will return a `ParseIntError`. In that case, we want to
-// immediately return that error from our function and not try to multiply and
-// add.
+// 현재 이 함수는 에러를 전혀 처리하지 않습니다. 숫자가 아닌 문자열로 `total_cost`
+// 함수를 호출하면 `ParseIntError`를 반환하게 해야 합니다. 이 경우 곱셈과 덧셈을
+// 시도하지 말고 함수에서 즉시 해당 에러를 반환하려고 합니다.
 //
-// There are at least two ways to implement this that are both correct. But one
-// is a lot shorter!
+// 올바른 구현 방법이 두 가지 이상 있지만, 그중 하나가 훨씬 짧습니다!
 
 use std::num::ParseIntError;
 
@@ -20,14 +15,14 @@ fn total_cost(item_quantity: &str) -> Result<i32, ParseIntError> {
     let processing_fee = 1;
     let cost_per_item = 5;
 
-    // TODO: Handle the error case as described above.
+    // TODO: 위에서 설명한 대로 에러를 처리하세요.
     let qty = item_quantity.parse::<i32>();
 
     Ok(qty * cost_per_item + processing_fee)
 }
 
 fn main() {
-    // You can optionally experiment here.
+    // 원한다면 여기서 코드를 실험해 보세요.
 }
 
 #[cfg(test)]

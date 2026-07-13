@@ -1,14 +1,13 @@
-// `Vec<T>` is generic over the type `T`. In most cases, the compiler is able to
-// infer `T`, for example after pushing a value with a concrete type to the vector.
-// But in this exercise, the compiler needs some help through a type annotation.
+// `Vec<T>`는 타입 `T`에 대한 제네릭입니다. 대부분의 경우 컴파일러는 구체적인 타입의
+// 값을 벡터에 추가한 뒤와 같이 `T`를 추론할 수 있습니다. 하지만 이 연습문제에서는
+// 타입 명시로 컴파일러를 도와야 합니다.
 
 fn main() {
-    // TODO: Fix the compiler error by annotating the type of the vector
-    // `Vec<T>`. Choose `T` as some integer type that can be created from
-    // `u8` and `i8`.
+    // TODO: 벡터의 타입 `Vec<T>`를 명시하여 컴파일러 에러를 고치세요.
+    // `u8`과 `i8`에서 만들 수 있는 정수 타입을 `T`로 선택하세요.
     let mut numbers = Vec::new();
 
-    // Don't change the lines below.
+    // 아래 줄은 변경하지 마세요.
     let n1: u8 = 42;
     numbers.push(n1.into());
     let n2: i8 = -1;

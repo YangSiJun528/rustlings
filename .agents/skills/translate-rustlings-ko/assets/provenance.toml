@@ -1,0 +1,30 @@
+schema_version = 1
+
+[upstream]
+repository = "https://github.com/rust-lang/rustlings"
+from_ref = "<previous-ref>"
+from_commit = "<previous-commit>"
+to_ref = "<target-ref>"
+to_commit = "<target-commit>"
+
+[reference]
+repository = "https://github.com/rust-kr/doc.rust-kr.org"
+commit = "<reference-commit>"
+
+[[runs]]
+mode = "ai-assisted"
+provider = "<provider>"
+model = "<exact-model-id-or-not-exposed>"
+surface = "<tool-or-client>"
+skill = "translate-rustlings-ko"
+skill_commit = "<skill-commit-or-working-tree>"
+translated_at = "<ISO-8601>"
+human_reviewed = false
+reviewer = ""
+term_status = "approved"
+files = ["<repository-relative-path>"]
+references = ["https://doc.rust-kr.org/<same-or-related-topic>.html"]
+
+# 도구가 실제 사용량을 제공할 때만 주석을 해제한다.
+# input_tokens = 0
+# output_tokens = 0

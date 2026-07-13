@@ -1,24 +1,4 @@
-// Tests are important to ensure that your code does what you think it should
-// do.
-
-fn is_even(n: i64) -> bool {
-    n % 2 == 0
-}
-
 fn main() {
-    // You can optionally experiment here.
-}
-
-#[cfg(test)]
-mod tests {
-    // When writing unit tests, it is common to import everything from the outer
-    // module (`super`) using a wildcard.
-    use super::*;
-
-    #[test]
-    fn you_can_assert() {
-        assert!(is_even(0));
-        assert!(!is_even(-1));
-        //      ^ You can assert `false` using the negation operator `!`.
-    }
+    // 이 해답 파일은 수정하지 마세요!
+    // 연습문제를 완료하면 내용이 자동으로 채워집니다.
 }

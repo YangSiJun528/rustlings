@@ -1,10 +1,4 @@
 fn main() {
-    let mut res = 42;
-    let option = Some(12);
-    // Use `if-let` instead of iteration.
-    if let Some(x) = option {
-        res += x;
-    }
-
-    println!("{res}");
+    // 이 해답 파일은 수정하지 마세요!
+    // 연습문제를 완료하면 내용이 자동으로 채워집니다.
 }

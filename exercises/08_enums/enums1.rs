@@ -1,6 +1,6 @@
 #[derive(Debug)]
 enum Message {
-    // TODO: Define a few types of messages as used below.
+    // TODO: 아래에서 사용하는 몇 가지 메시지 타입을 정의하세요.
 }
 
 fn main() {

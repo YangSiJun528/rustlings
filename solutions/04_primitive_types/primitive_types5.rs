@@ -1,8 +1,4 @@
 fn main() {
-    let cat = ("Furry McFurson", 3.5);
-
-    // Destructuring the tuple.
-    let (name, age) = cat;
-
-    println!("{name} is {age} years old");
+    // 이 해답 파일은 수정하지 마세요!
+    // 연습문제를 완료하면 내용이 자동으로 채워집니다.
 }

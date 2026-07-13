@@ -1,10 +1,12 @@
-# Enums
+# 열거형
 
-Rust allows you to define types called "enums" which enumerate possible values.
-Enums are a feature in many languages, but their capabilities differ in each language. Rust's enums are most similar to algebraic data types in functional languages, such as F#, OCaml, and Haskell.
-Useful in combination with enums is Rust's "pattern matching" facility, which makes it easy to run different code for different values of an enumeration.
+Rust에서는 가능한 값을 열거하는 "열거형"이라는 타입을 정의할 수 있습니다.
+여러 언어가 열거형을 제공하지만 기능은 언어마다 다릅니다. Rust의 열거형은 F#, OCaml,
+Haskell 같은 함수형 언어의 대수적 데이터 타입과 가장 비슷합니다.
+열거형과 함께 유용한 기능으로 "패턴 매칭"이 있습니다. 열거형의 값에 따라 서로 다른
+코드를 쉽게 실행할 수 있습니다.
 
-## Further information
+## 더 알아보기
 
-- [Enums](https://doc.rust-lang.org/book/ch06-00-enums.html)
-- [Pattern syntax](https://doc.rust-lang.org/book/ch19-03-pattern-syntax.html)
+- [열거형과 패턴 매칭](https://doc.rust-kr.org/ch06-00-enums.html)
+- [패턴 문법](https://doc.rust-kr.org/ch19-03-pattern-syntax.html)

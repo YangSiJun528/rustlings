@@ -1,9 +1,4 @@
 fn main() {
-    let number = "T-H-R-E-E";
-    println!("Spell a number: {number}");
-
-    // Using variable shadowing
-    // https://doc.rust-lang.org/book/ch03-01-variables-and-mutability.html#shadowing
-    let number = 3;
-    println!("Number plus two is: {}", number + 2);
+    // 이 해답 파일은 수정하지 마세요!
+    // 연습문제를 완료하면 내용이 자동으로 채워집니다.
 }

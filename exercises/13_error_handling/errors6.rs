@@ -1,8 +1,7 @@
-// Using catch-all error types like `Box<dyn Error>` isn't recommended for
-// library code where callers might want to make decisions based on the error
-// content instead of printing it out or propagating it further. Here, we define
-// a custom error type to make it possible for callers to decide what to do next
-// when our function returns an error.
+// 호출자가 에러를 출력하거나 전달하는 대신 에러 내용에 따라 결정을 내려야 할 수 있는
+// 라이브러리 코드에서는 `Box<dyn Error>` 같은 포괄적인 에러 타입을 권장하지 않습니다.
+// 여기서는 함수가 에러를 반환했을 때 호출자가 다음 동작을 결정할 수 있도록 커스텀
+// 에러 타입을 정의합니다.
 
 use std::num::ParseIntError;
 
@@ -12,7 +11,7 @@ enum CreationError {
     Zero,
 }
 
-// A custom error type that we will be using in `PositiveNonzeroInteger::parse`.
+// `PositiveNonzeroInteger::parse`에서 사용할 커스텀 에러 타입입니다.
 #[derive(PartialEq, Debug)]
 enum ParsePosNonzeroError {
     Creation(CreationError),
@@ -24,7 +23,7 @@ impl ParsePosNonzeroError {
         Self::Creation(err)
     }
 
-    // TODO: Add another error conversion function here.
+    // TODO: 여기에 다른 에러 변환 함수를 추가하세요.
     // fn from_parse_int(???) -> Self { ??? }
 }
 
@@ -41,15 +40,15 @@ impl PositiveNonzeroInteger {
     }
 
     fn parse(s: &str) -> Result<Self, ParsePosNonzeroError> {
-        // TODO: change this to return an appropriate error instead of panicking
-        // when `parse()` returns an error.
+        // TODO: `parse()`가 에러를 반환할 때 패닉을 일으키는 대신 적절한 에러를
+        // 반환하도록 변경하세요.
         let x: i64 = s.parse().unwrap();
         Self::new(x).map_err(ParsePosNonzeroError::from_creation)
     }
 }
 
 fn main() {
-    // You can optionally experiment here.
+    // 원한다면 여기서 코드를 실험해 보세요.
 }
 
 #[cfg(test)]

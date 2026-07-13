@@ -1,12 +1,8 @@
-// We're collecting different fruits to bake a delicious fruit cake. For this,
-// we have a basket, which we'll represent in the form of a hash map. The key
-// represents the name of each fruit we collect and the value represents how
-// many of that particular fruit we have collected. Three types of fruits -
-// Apple (4), Mango (2) and Lychee (5) are already in the basket hash map. You
-// must add fruit to the basket so that there is at least one of each kind and
-// more than 11 in total - we have a lot of mouths to feed. You are not allowed
-// to insert any more of the fruits that are already in the basket (Apple,
-// Mango, and Lychee).
+// 맛있는 과일 케이크를 만들려고 여러 과일을 모읍니다. 바구니는 해시맵으로
+// 나타냅니다. 키는 과일 이름을, 값은 모은 해당 과일의 개수를 나타냅니다.
+// 바구니에는 사과 4개, 망고 2개, 리치 5개가 이미 들어 있습니다. 모든 종류가
+// 하나 이상이고 합계가 11개를 넘도록 과일을 추가하세요. 먹을 사람이 많습니다.
+// 이미 들어 있는 사과, 망고, 리치는 더 추가할 수 없습니다.
 
 use std::collections::HashMap;
 
@@ -29,21 +25,20 @@ fn fruit_basket(basket: &mut HashMap<Fruit, u32>) {
     ];
 
     for fruit in fruit_kinds {
-        // TODO: Insert new fruits if they are not already present in the
-        // basket. Note that you are not allowed to put any type of fruit that's
-        // already present!
+        // TODO: 아직 바구니에 없는 과일을 추가하세요. 이미 있는 종류의 과일은
+        // 넣을 수 없습니다!
     }
 }
 
 fn main() {
-    // You can optionally experiment here.
+    // 원한다면 여기서 코드를 실험해 보세요.
 }
 
 #[cfg(test)]
 mod tests {
     use super::*;
 
-    // Don't modify this function!
+    // 이 함수는 수정하지 마세요!
     fn get_fruit_basket() -> HashMap<Fruit, u32> {
         let content = [(Fruit::Apple, 4), (Fruit::Mango, 2), (Fruit::Lychee, 5)];
         HashMap::from_iter(content)
@@ -89,7 +84,7 @@ mod tests {
 
         for fruit_kind in fruit_kinds {
             let Some(amount) = basket.get(&fruit_kind) else {
-                panic!("Fruit kind {fruit_kind:?} was not found in basket");
+                panic!("바구니에서 {fruit_kind:?} 종류의 과일을 찾을 수 없습니다");
             };
             assert!(*amount > 0);
         }

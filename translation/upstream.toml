@@ -1,0 +1,17 @@
+schema_version = 1
+
+[upstream]
+repository = "https://github.com/rust-lang/rustlings"
+tracking = "release"
+ref = "v6.5.0"
+commit = "2af9e89ba536fad01aa828b06e0ac2174bad0f6d"
+
+[reference]
+repository = "https://github.com/rust-kr/doc.rust-kr.org"
+ref = "main"
+commit = "cbbea2ca830cb0c090651111b3a18f5d5beabace"
+
+[local]
+format = "community-exercises"
+rustlings_version = "6.5.0"
+recorded_on = "2026-07-13"

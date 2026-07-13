@@ -1,8 +1,7 @@
-// Let's define a simple model to track Rustlings' exercise progress. Progress
-// will be modelled using a hash map. The name of the exercise is the key and
-// the progress is the value. Two counting functions were created to count the
-// number of exercises with a given progress. Recreate this counting
-// functionality using iterators. Try to not use imperative loops (for/while).
+// Rustlings 연습문제 진행 상황을 추적하는 간단한 모델을 정의해 봅시다. 진행 상황은
+// 해시맵으로 나타냅니다. 연습문제 이름이 키이고 진행 상황이 값입니다. 주어진 진행
+// 상황에 해당하는 연습문제 수를 세는 함수 두 개가 있습니다. 반복자로 이 기능을 다시
+// 만드세요. 명령형 반복문(for/while)은 가급적 사용하지 마세요.
 
 use std::collections::HashMap;
 
@@ -23,10 +22,9 @@ fn count_for(map: &HashMap<String, Progress>, value: Progress) -> usize {
     count
 }
 
-// TODO: Implement the functionality of `count_for` but with an iterator instead
-// of a `for` loop.
+// TODO: `for` 루프 대신 반복자로 `count_for`의 기능을 구현하세요.
 fn count_iterator(map: &HashMap<String, Progress>, value: Progress) -> usize {
-    // `map` is a hash map with `String` keys and `Progress` values.
+    // `map`은 `String` 키와 `Progress` 값을 갖는 해시맵입니다.
     // map = { "variables1": Complete, "from_str": None, … }
 }
 
@@ -42,16 +40,15 @@ fn count_collection_for(collection: &[HashMap<String, Progress>], value: Progres
     count
 }
 
-// TODO: Implement the functionality of `count_collection_for` but with an
-// iterator instead of a `for` loop.
+// TODO: `for` 루프 대신 반복자로 `count_collection_for`의 기능을 구현하세요.
 fn count_collection_iterator(collection: &[HashMap<String, Progress>], value: Progress) -> usize {
-    // `collection` is a slice of hash maps.
+    // `collection`은 해시맵의 슬라이스입니다.
     // collection = [{ "variables1": Complete, "from_str": None, … },
     //               { "variables2": Complete, … }, … ]
 }
 
 fn main() {
-    // You can optionally experiment here.
+    // 원한다면 여기서 코드를 실험해 보세요.
 }
 
 #[cfg(test)]

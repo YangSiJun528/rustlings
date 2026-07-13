@@ -1,7 +1,7 @@
-# Modules
+# 모듈
 
-In this section we'll give you an introduction to Rust's module system.
+이 절에서는 Rust의 모듈 시스템을 소개합니다.
 
-## Further information
+## 더 알아보기
 
-- [The Module System](https://doc.rust-lang.org/book/ch07-00-managing-growing-projects-with-packages-crates-and-modules.html)
+- [커져 가는 프로젝트를 패키지, 크레이트, 모듈로 관리하기](https://doc.rust-kr.org/ch07-00-managing-growing-projects-with-packages-crates-and-modules.html)

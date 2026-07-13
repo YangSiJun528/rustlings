@@ -1,15 +1,15 @@
-// The Clippy tool is a collection of lints to analyze your code so you can
-// catch common mistakes and improve your Rust code.
+// Clippy는 코드를 분석하는 린트 모음으로, 흔한 실수를 찾아내고 Rust 코드를
+// 개선하도록 돕습니다.
 //
-// For these exercises, the code will fail to compile when there are Clippy
-// warnings. Check Clippy's suggestions from the output to solve the exercise.
+// 이 연습문제에서는 Clippy 경고가 있으면 코드 컴파일이 실패합니다. 출력에 표시된
+// Clippy의 제안을 확인하여 연습문제를 푸세요.
 
 fn main() {
-    // TODO: Fix the Clippy lint in this line.
+    // TODO: 이 줄의 Clippy 린트를 고치세요.
     let pi = 3.14;
     let radius: f32 = 5.0;
 
     let area = pi * radius.powi(2);
 
-    println!("The area of a circle with radius {radius:.2} is {area:.5}");
+    println!("반지름이 {radius:.2}인 원의 넓이는 {area:.5}입니다");
 }

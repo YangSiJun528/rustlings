@@ -1,0 +1,7 @@
+interface:
+  display_name: "Rustlings 한국어 Goal 실행"
+  short_description: "완료 조건까지 Rustlings 번역 동기화를 반복 검증"
+  default_prompt: "Use $run-rustlings-ko-goal to translate or synchronize a bounded Rustlings batch until every required repository check passes."
+
+policy:
+  allow_implicit_invocation: false

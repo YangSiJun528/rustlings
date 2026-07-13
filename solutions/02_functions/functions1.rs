@@ -1,8 +1,4 @@
-// Some function with the name `call_me` without arguments or a return value.
-fn call_me() {
-    println!("Hello world!");
-}
-
 fn main() {
-    call_me();
+    // 이 해답 파일은 수정하지 마세요!
+    // 연습문제를 완료하면 내용이 자동으로 채워집니다.
 }

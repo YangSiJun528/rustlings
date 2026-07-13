@@ -1,15 +1,12 @@
-// This exercise is an altered version of the `errors4` exercise. It uses some
-// concepts that we won't get to until later in the course, like `Box` and the
-// `From` trait. It's not important to understand them in detail right now, but
-// you can read ahead if you like. For now, think of the `Box<dyn ???>` type as
-// an "I want anything that does ???" type.
+// 이 연습문제는 `errors4`를 수정한 버전입니다. `Box`와 `From` 트레이트처럼
+// 과정의 뒤쪽에서 배울 개념을 사용합니다. 지금 자세히 이해할 필요는 없지만 원한다면
+// 미리 읽어도 됩니다. 지금은 `Box<dyn ???>` 타입을 "???를 하는 것이면 무엇이든
+// 원한다"라는 타입으로 생각하세요.
 //
-// In short, this particular use case for boxes is for when you want to own a
-// value and you care only that it is a type which implements a particular
-// trait. To do so, the `Box` is declared as of type `Box<dyn Trait>` where
-// `Trait` is the trait the compiler looks for on any value used in that
-// context. For this exercise, that context is the potential errors which
-// can be returned in a `Result`.
+// 간단히 말해 이 박스 사용법은 값을 소유하면서 그 값이 특정 트레이트를 구현한
+// 타입인지에만 관심이 있을 때 씁니다. `Box`를 `Box<dyn Trait>` 타입으로 선언하면
+// 컴파일러는 해당 문맥에서 쓰는 모든 값이 `Trait`를 구현했는지 확인합니다. 이
+// 연습문제의 문맥은 `Result`로 반환할 수 있는 여러 에러입니다.
 
 use std::error::Error;
 use std::fmt;
@@ -20,12 +17,12 @@ enum CreationError {
     Zero,
 }
 
-// This is required so that `CreationError` can implement `Error`.
+// `CreationError`가 `Error`를 구현하려면 필요합니다.
 impl fmt::Display for CreationError {
     fn fmt(&self, f: &mut fmt::Formatter) -> fmt::Result {
         let description = match *self {
-            CreationError::Negative => "number is negative",
-            CreationError::Zero => "number is zero",
+            CreationError::Negative => "음수입니다",
+            CreationError::Zero => "0입니다",
         };
         f.write_str(description)
     }
@@ -46,11 +43,11 @@ impl PositiveNonzeroInteger {
     }
 }
 
-// TODO: Add the correct return type `Result<(), Box<dyn ???>>`. What can we
-// use to describe both errors? Is there a trait which both errors implement?
+// TODO: 올바른 반환 타입 `Result<(), Box<dyn ???>>`을 추가하세요. 두 에러를 모두
+// 설명하는 데 무엇을 쓸 수 있을까요? 두 에러가 모두 구현한 트레이트가 있을까요?
 fn main() {
     let pretend_user_input = "42";
     let x: i64 = pretend_user_input.parse()?;
-    println!("output={:?}", PositiveNonzeroInteger::new(x)?);
+    println!("출력={:?}", PositiveNonzeroInteger::new(x)?);
     Ok(())
 }

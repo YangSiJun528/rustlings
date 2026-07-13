@@ -1,28 +1,28 @@
-// AsRef and AsMut allow for cheap reference-to-reference conversions. Read more
-// about them at https://doc.rust-lang.org/std/convert/trait.AsRef.html and
-// https://doc.rust-lang.org/std/convert/trait.AsMut.html, respectively.
+// AsRef와 AsMut을 사용하면 참조자 사이를 저렴하게 변환할 수 있습니다. 자세한 내용은
+// 각각 https://doc.rust-lang.org/std/convert/trait.AsRef.html 과
+// https://doc.rust-lang.org/std/convert/trait.AsMut.html 을 참고하세요.
 
-// Obtain the number of bytes (not characters) in the given argument
-// (`.len()` returns the number of bytes in a string).
-// TODO: Add the `AsRef` trait appropriately as a trait bound.
+// 주어진 인수의 문자 수가 아닌 바이트 수를 구합니다.
+// (`.len()`은 문자열의 바이트 수를 반환합니다.)
+// TODO: `AsRef` 트레이트를 트레이트 바운드로 적절히 추가하세요.
 fn byte_counter<T>(arg: T) -> usize {
     arg.as_ref().len()
 }
 
-// Obtain the number of characters (not bytes) in the given argument.
-// TODO: Add the `AsRef` trait appropriately as a trait bound.
+// 주어진 인수의 바이트 수가 아닌 문자 수를 구합니다.
+// TODO: `AsRef` 트레이트를 트레이트 바운드로 적절히 추가하세요.
 fn char_counter<T>(arg: T) -> usize {
     arg.as_ref().chars().count()
 }
 
-// Squares a number using `as_mut()`.
-// TODO: Add the appropriate trait bound.
+// `as_mut()`을 사용하여 수를 제곱합니다.
+// TODO: 적절한 트레이트 바운드를 추가하세요.
 fn num_sq<T>(arg: &mut T) {
-    // TODO: Implement the function body.
+    // TODO: 함수 본문을 구현하세요.
 }
 
 fn main() {
-    // You can optionally experiment here.
+    // 원한다면 여기서 코드를 실험해 보세요.
 }
 
 #[cfg(test)]

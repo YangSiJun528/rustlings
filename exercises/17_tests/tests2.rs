@@ -1,11 +1,11 @@
-// Calculates the power of 2 using a bit shift.
-// `1 << n` is equivalent to "2 to the power of n".
+// 비트 시프트로 2의 거듭제곱을 계산합니다.
+// `1 << n`은 "2의 n제곱"과 같습니다.
 fn power_of_2(n: u8) -> u64 {
     1 << n
 }
 
 fn main() {
-    // You can optionally experiment here.
+    // 원한다면 여기서 코드를 실험해 보세요.
 }
 
 #[cfg(test)]
@@ -14,7 +14,7 @@ mod tests {
 
     #[test]
     fn you_can_assert_eq() {
-        // TODO: Test the function `power_of_2` with some values.
+        // TODO: 몇 가지 값으로 `power_of_2` 함수를 테스트하세요.
         assert_eq!();
         assert_eq!();
         assert_eq!();

@@ -1,17 +1,15 @@
-# Vectors
+# 벡터
 
-Vectors are one of the most-used Rust data structures. In other programming
-languages, they'd simply be called Arrays, but since Rust operates on a
-bit of a lower level, an array in Rust is stored on the stack (meaning it
-can't grow or shrink, and the size needs to be known at compile time),
-and a Vector is stored in the heap (where these restrictions do not apply).
+벡터는 Rust에서 가장 많이 쓰이는 데이터 구조 가운데 하나입니다. 다른 프로그래밍
+언어에서는 단순히 배열이라고 부르기도 하지만, Rust는 조금 더 저수준에서 동작합니다.
+Rust의 배열은 스택에 저장되므로 크기를 늘리거나 줄일 수 없고 컴파일 타임에 크기를
+알아야 합니다. 벡터는 이러한 제약이 없는 힙에 저장됩니다.
 
-Vectors are a bit of a later chapter in the book, but we think that they're
-useful enough to talk about them a bit earlier. We shall be talking about
-the other useful data structure, hash maps, later.
+벡터는 책의 뒤쪽 장에서 다루지만 충분히 유용하므로 여기서 조금 일찍 소개합니다.
+또 다른 유용한 데이터 구조인 해시 맵은 나중에 살펴봅니다.
 
-## Further information
+## 더 알아보기
 
-- [Storing Lists of Values with Vectors](https://doc.rust-lang.org/book/ch08-01-vectors.html)
+- [벡터에 여러 값의 목록 저장하기](https://doc.rust-kr.org/ch08-01-vectors.html)
 - [`iter_mut`](https://doc.rust-lang.org/std/primitive.slice.html#method.iter_mut)
 - [`map`](https://doc.rust-lang.org/std/iter/trait.Iterator.html#method.map)

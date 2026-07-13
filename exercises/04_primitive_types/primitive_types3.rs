@@ -1,11 +1,11 @@
 fn main() {
-    // TODO: Create an array called `a` with at least 100 elements in it.
+    // TODO: 원소가 100개 이상인 `a` 배열을 만드세요.
     // let a = ???
 
     if a.len() >= 100 {
-        println!("Wow, that's a big array!");
+        println!("와, 큰 배열이네요!");
     } else {
-        println!("Meh, I eat arrays like that for breakfast.");
-        panic!("Array not big enough, more elements needed");
+        println!("이 정도 배열은 아침 식사로도 부족합니다.");
+        panic!("배열이 충분히 크지 않습니다. 원소가 더 필요합니다");
     }
 }

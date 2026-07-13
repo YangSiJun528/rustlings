@@ -1,11 +1,11 @@
 fn main() {
-    // You can optionally experiment here.
+    // 원한다면 여기서 코드를 실험해 보세요.
 }
 
 #[cfg(test)]
 mod tests {
-    // TODO: Fix the compiler errors only by reordering the lines in the test.
-    // Don't add, change or remove any line.
+    // TODO: 테스트의 줄 순서만 바꾸어 컴파일러 에러를 고치세요.
+    // 줄을 추가하거나 변경하거나 제거하지 마세요.
     #[test]
     fn move_semantics4() {
         let mut x = Vec::new();

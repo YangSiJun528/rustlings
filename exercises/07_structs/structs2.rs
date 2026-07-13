@@ -22,7 +22,7 @@ fn create_order_template() -> Order {
 }
 
 fn main() {
-    // You can optionally experiment here.
+    // 원한다면 여기서 코드를 실험해 보세요.
 }
 
 #[cfg(test)]
@@ -33,7 +33,7 @@ mod tests {
     fn your_order() {
         let order_template = create_order_template();
 
-        // TODO: Create your own order using the update syntax and template above!
+        // TODO: 위의 템플릿과 구조체 업데이트 문법으로 주문을 만드세요!
         // let your_order =
 
         assert_eq!(your_order.name, "Hacker in Rust");

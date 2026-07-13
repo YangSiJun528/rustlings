@@ -1,6 +1,6 @@
-// Lifetimes are also needed when structs hold references.
+// 구조체가 참조자를 가질 때도 라이프타임이 필요합니다.
 
-// TODO: Fix the compiler errors about the struct.
+// TODO: 구조체와 관련된 컴파일러 에러를 고치세요.
 struct Book {
     author: &str,
     title: &str,

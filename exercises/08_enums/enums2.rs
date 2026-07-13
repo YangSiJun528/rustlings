@@ -6,7 +6,7 @@ struct Point {
 
 #[derive(Debug)]
 enum Message {
-    // TODO: Define the different variants used below.
+    // TODO: 아래에서 사용하는 여러 배리언트를 정의하세요.
 }
 
 impl Message {

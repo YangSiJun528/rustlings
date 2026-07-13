@@ -1,16 +1,4 @@
-#[derive(Debug)]
-enum Message {
-    Resize,
-    Move,
-    Echo,
-    ChangeColor,
-    Quit,
-}
-
 fn main() {
-    println!("{:?}", Message::Resize);
-    println!("{:?}", Message::Move);
-    println!("{:?}", Message::Echo);
-    println!("{:?}", Message::ChangeColor);
-    println!("{:?}", Message::Quit);
+    // 이 해답 파일은 수정하지 마세요!
+    // 연습문제를 완료하면 내용이 자동으로 채워집니다.
 }

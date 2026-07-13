@@ -1,5 +1,5 @@
-// Structs contain data, but can also have logic. In this exercise, we have
-// defined the `Package` struct, and we want to test some logic attached to it.
+// 구조체에는 데이터뿐 아니라 로직도 담을 수 있습니다. 이 연습문제에서는
+// `Package` 구조체를 정의하고 여기에 연결된 로직을 테스트합니다.
 
 #[derive(Debug)]
 struct Package {
@@ -11,9 +11,9 @@ struct Package {
 impl Package {
     fn new(sender_country: String, recipient_country: String, weight_in_grams: u32) -> Self {
         if weight_in_grams < 10 {
-            // This isn't how you should handle errors in Rust, but we will
-            // learn about error handling later.
-            panic!("Can't ship a package with weight below 10 grams");
+            // Rust에서 권장하는 에러 처리 방법은 아니지만, 에러 처리는
+            // 나중에 배웁니다.
+            panic!("무게가 10그램 미만인 소포는 배송할 수 없습니다");
         }
 
         Self {
@@ -23,20 +23,20 @@ impl Package {
         }
     }
 
-    // TODO: Add the correct return type to the function signature.
+    // TODO: 함수 시그니처에 올바른 반환 타입을 추가하세요.
     fn is_international(&self) {
-        // TODO: Read the tests that use this method to find out when a package
-        // is considered international.
+        // TODO: 이 메서드를 사용하는 테스트를 읽고 언제 국제 배송으로
+        // 간주하는지 알아내세요.
     }
 
-    // TODO: Add the correct return type to the function signature.
+    // TODO: 함수 시그니처에 올바른 반환 타입을 추가하세요.
     fn get_fees(&self, cents_per_gram: u32) {
-        // TODO: Calculate the package's fees.
+        // TODO: 배송 요금을 계산하세요.
     }
 }
 
 fn main() {
-    // You can optionally experiment here.
+    // 원한다면 여기서 코드를 실험해 보세요.
 }
 
 #[cfg(test)]

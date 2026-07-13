@@ -1,11 +1,11 @@
-// The trait `AppendBar` has only one function which appends "Bar" to any object
-// implementing this trait.
+// `AppendBar` 트레이트에는 이 트레이트를 구현하는 객체에 "Bar"를 붙이는 함수가
+// 하나만 있습니다.
 trait AppendBar {
     fn append_bar(self) -> Self;
 }
 
 impl AppendBar for String {
-    // TODO: Implement `AppendBar` for the type `String`.
+    // TODO: `String` 타입에 `AppendBar`를 구현하세요.
 }
 
 fn main() {

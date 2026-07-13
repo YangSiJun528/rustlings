@@ -1,8 +1,8 @@
-# Functions
+# 함수
 
-Here, you'll learn how to write functions and how the Rust compiler can help you debug errors even
-in more complex code.
+여기서는 함수를 작성하는 방법과 더 복잡한 코드에서도 Rust 컴파일러의 도움을 받아
+에러를 디버깅하는 방법을 배웁니다.
 
-## Further information
+## 더 알아보기
 
-- [How Functions Work](https://doc.rust-lang.org/book/ch03-03-how-functions-work.html)
+- [함수](https://doc.rust-kr.org/ch03-03-how-functions-work.html)

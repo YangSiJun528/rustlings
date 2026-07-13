@@ -1,7 +1,8 @@
-# Tests
+# 테스트
 
-Going out of order from the book to cover tests -- many of the following exercises will ask you to make tests pass!
+책의 순서에서 벗어나 테스트를 먼저 다룹니다. 이후 연습문제에서는 테스트를 통과시키라는
+요구가 자주 나옵니다!
 
-## Further information
+## 더 알아보기
 
-- [Writing Tests](https://doc.rust-lang.org/book/ch11-01-writing-tests.html)
+- [테스트 작성 방법](https://doc.rust-kr.org/ch11-01-writing-tests.html)

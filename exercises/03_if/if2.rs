@@ -1,4 +1,4 @@
-// TODO: Fix the compiler error on this function.
+// TODO: 이 함수의 컴파일러 에러를 고치세요.
 fn picky_eater(food: &str) -> &str {
     if food == "strawberry" {
         "Yummy!"
@@ -8,18 +8,18 @@ fn picky_eater(food: &str) -> &str {
 }
 
 fn main() {
-    // You can optionally experiment here.
+    // 원한다면 여기서 코드를 실험해 보세요.
 }
 
-// TODO: Read the tests to understand the desired behavior.
-// Make all tests pass without changing them.
+// TODO: 테스트를 읽고 원하는 동작을 파악하세요.
+// 테스트는 변경하지 말고 모두 통과시키세요.
 #[cfg(test)]
 mod tests {
     use super::*;
 
     #[test]
     fn yummy_food() {
-        // This means that calling `picky_eater` with the argument "strawberry" should return "Yummy!".
+        // `picky_eater`를 인수 "strawberry"로 호출하면 "Yummy!"를 반환해야 한다는 뜻입니다.
         assert_eq!(picky_eater("strawberry"), "Yummy!");
     }
 

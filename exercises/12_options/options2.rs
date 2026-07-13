@@ -1,5 +1,5 @@
 fn main() {
-    // You can optionally experiment here.
+    // 원한다면 여기서 코드를 실험해 보세요.
 }
 
 #[cfg(test)]
@@ -9,7 +9,7 @@ mod tests {
         let target = "rustlings";
         let optional_target = Some(target);
 
-        // TODO: Make this an if-let statement whose value is `Some`.
+        // TODO: 값이 `Some`인 if-let 구문으로 만드세요.
         word = optional_target {
             assert_eq!(word, target);
         }
@@ -26,9 +26,9 @@ mod tests {
 
         let mut cursor = range;
 
-        // TODO: Make this a while-let statement. Remember that `Vec::pop()`
-        // adds another layer of `Option`. You can do nested pattern matching
-        // in if-let and while-let statements.
+        // TODO: while-let 구문으로 만드세요. `Vec::pop()`은 `Option`을 한 겹 더
+        // 추가한다는 점을 기억하세요. if-let과 while-let 구문에서 중첩 패턴
+        // 매칭을 할 수 있습니다.
         integer = optional_integers.pop() {
             assert_eq!(integer, cursor);
             cursor -= 1;

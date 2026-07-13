@@ -1,12 +1,11 @@
-// TODO: This function refuses to generate text to be printed on a nametag if
-// you pass it an empty string. It'd be nicer if it explained what the problem
-// was instead of just returning `None`. Thankfully, Rust has a similar
-// construct to `Option` that can be used to express error conditions. Change
-// the function signature and body to return `Result<String, String>` instead
-// of `Option<String>`.
+// TODO: 이 함수에 빈 문자열을 전달하면 이름표에 출력할 텍스트를 만들지 않습니다.
+// 단순히 `None`을 반환하는 대신 무엇이 문제인지 설명하면 더 좋을 것입니다. 다행히
+// Rust에는 에러 상태를 표현할 수 있는 `Option`과 비슷한 구조가 있습니다. 함수
+// 시그니처와 본문을 변경하여 `Option<String>` 대신 `Result<String, String>`을
+// 반환하게 하세요.
 fn generate_nametag_text(name: String) -> Option<String> {
     if name.is_empty() {
-        // Empty names aren't allowed
+        // 빈 이름은 허용하지 않습니다.
         None
     } else {
         Some(format!("Hi! My name is {name}"))
@@ -14,7 +13,7 @@ fn generate_nametag_text(name: String) -> Option<String> {
 }
 
 fn main() {
-    // You can optionally experiment here.
+    // 원한다면 여기서 코드를 실험해 보세요.
 }
 
 #[cfg(test)]

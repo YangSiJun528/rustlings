@@ -1,6 +1,6 @@
-# Official Rustlings solutions
+# 공식 Rustlings 해답
 
-Before you finish an exercise, its solution file will only contain an empty `main` function.
-The content of this file will be automatically replaced by the actual solution once you finish the exercise.
+연습문제를 완료하기 전에는 해당 해답 파일에 빈 `main` 함수만 들어 있습니다.
+연습문제를 완료하면 이 파일의 내용이 실제 해답으로 자동 교체됩니다.
 
-Note that these solutions are often only _one possibility_ to solve an exercise.
+이 해답은 연습문제를 푸는 여러 방법 가운데 _한 가지_일 뿐인 경우가 많습니다.

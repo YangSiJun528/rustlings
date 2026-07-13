@@ -1,8 +1,7 @@
 trait Licensed {
-    // TODO: Add a default implementation for `licensing_info` so that
-    // implementors like the two structs below can share that default behavior
-    // without repeating the function.
-    // The default license information should be the string "Default license".
+    // TODO: 아래 두 구조체 같은 구현체가 함수를 반복하지 않고 기본 동작을 공유할 수
+    // 있도록 `licensing_info`의 기본 구현을 추가하세요.
+    // 기본 라이선스 정보는 문자열 "Default license"여야 합니다.
     fn licensing_info(&self) -> String;
 }
 
@@ -14,11 +13,11 @@ struct OtherSoftware {
     version_number: String,
 }
 
-impl Licensed for SomeSoftware {} // Don't edit this line.
-impl Licensed for OtherSoftware {} // Don't edit this line.
+impl Licensed for SomeSoftware {} // 이 줄은 변경하지 마세요.
+impl Licensed for OtherSoftware {} // 이 줄은 변경하지 마세요.
 
 fn main() {
-    // You can optionally experiment here.
+    // 원한다면 여기서 코드를 실험해 보세요.
 }
 
 #[cfg(test)]

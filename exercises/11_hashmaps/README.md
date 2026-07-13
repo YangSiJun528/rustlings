@@ -1,12 +1,12 @@
-# Hashmaps
+# 해시맵
 
-A *hash map* allows you to associate a value with a particular key.
-You may also know this by the names [*unordered map* in C++](https://en.cppreference.com/w/cpp/container/unordered_map),
-[*dictionary* in Python](https://docs.python.org/3/tutorial/datastructures.html#dictionaries) or an *associative array* in other languages.
+*해시맵*을 사용하면 특정 키에 값을 연관 지을 수 있습니다.
+C++의 [*unordered map*](https://en.cppreference.com/w/cpp/container/unordered_map),
+Python의 [*dictionary*](https://docs.python.org/3/tutorial/datastructures.html#dictionaries),
+다른 언어의 *연관 배열*이라는 이름으로 알고 있을 수도 있습니다.
 
-This is the other data structure that we've been talking about before, when
-talking about Vecs.
+벡터를 다룰 때 언급했던 또 다른 데이터 구조가 바로 해시맵입니다.
 
-## Further information
+## 더 알아보기
 
-- [Storing Keys with Associated Values in Hash Maps](https://doc.rust-lang.org/book/ch08-03-hash-maps.html)
+- [해시맵에 서로 연관된 키와 값 저장하기](https://doc.rust-kr.org/ch08-03-hash-maps.html)

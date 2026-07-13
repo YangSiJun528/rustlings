@@ -1,15 +1,4 @@
-fn is_a_color_word(attempt: &str) -> bool {
-    attempt == "green" || attempt == "blue" || attempt == "red"
-}
-
 fn main() {
-    let word = String::from("green");
-
-    if is_a_color_word(&word) {
-        //             ^ added to have `&String` which is automatically
-        //               coerced to `&str` by the compiler.
-        println!("That is a color word I know!");
-    } else {
-        println!("That is not a color word I know.");
-    }
+    // 이 해답 파일은 수정하지 마세요!
+    // 연습문제를 완료하면 내용이 자동으로 채워집니다.
 }

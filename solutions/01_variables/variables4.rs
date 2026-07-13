@@ -1,9 +1,4 @@
 fn main() {
-    // In Rust, variables are immutable by default.
-    // Adding the `mut` keyword after `let` makes the declared variable mutable.
-    let mut x = 3;
-    println!("Number {x}");
-
-    x = 5;
-    println!("Number {x}");
+    // 이 해답 파일은 수정하지 마세요!
+    // 연습문제를 완료하면 내용이 자동으로 채워집니다.
 }

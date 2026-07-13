@@ -1,6 +1,6 @@
 fn main() {
-    // TODO: Add the missing keyword.
+    // TODO: 빠진 키워드를 추가하세요.
     x = 5;
 
-    println!("x has the value {x}");
+    println!("x의 값은 {x}입니다");
 }

@@ -1,3 +1,3 @@
-# Quizzes
+# 퀴즈
 
-After every couple of sections, there will be a quiz in this directory that'll test your knowledge on a bunch of sections at once.
+몇 개의 절이 끝날 때마다 이 디렉터리의 퀴즈로 여러 절의 내용을 한꺼번에 확인합니다.

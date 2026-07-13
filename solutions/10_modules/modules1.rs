@@ -1,15 +1,4 @@
-mod sausage_factory {
-    fn get_secret_recipe() -> String {
-        String::from("Ginger")
-    }
-
-    // Added `pub` before `fn` to make the function accessible outside the module.
-    pub fn make_sausage() {
-        get_secret_recipe();
-        println!("sausage!");
-    }
-}
-
 fn main() {
-    sausage_factory::make_sausage();
+    // 이 해답 파일은 수정하지 마세요!
+    // 연습문제를 완료하면 내용이 자동으로 채워집니다.
 }

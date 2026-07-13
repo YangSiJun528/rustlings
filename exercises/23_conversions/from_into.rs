@@ -1,6 +1,5 @@
-// The `From` trait is used for value-to-value conversions. If `From` is
-// implemented, an implementation of `Into` is automatically provided.
-// You can read more about it in the documentation:
+// `From` 트레이트는 값에서 값으로 변환할 때 사용합니다. `From`을 구현하면
+// `Into` 구현이 자동으로 제공됩니다. 자세한 내용은 다음 문서를 참고하세요.
 // https://doc.rust-lang.org/std/convert/trait.From.html
 
 #[derive(Debug)]
@@ -9,8 +8,8 @@ struct Person {
     age: u8,
 }
 
-// We implement the Default trait to use it as a fallback when the provided
-// string is not convertible into a `Person` object.
+// 주어진 문자열을 `Person` 객체로 변환할 수 없을 때 대체 값으로 사용하도록
+// Default 트레이트를 구현합니다.
 impl Default for Person {
     fn default() -> Self {
         Self {
@@ -20,29 +19,27 @@ impl Default for Person {
     }
 }
 
-// TODO: Complete this `From` implementation to be able to parse a `Person`
-// out of a string in the form of "Mark,20".
-// Note that you'll need to parse the age component into a `u8` with something
-// like `"4".parse::<u8>()`.
+// TODO: "Mark,20" 형식의 문자열에서 `Person`을 파싱할 수 있도록 이 `From`
+// 구현을 완성하세요. `"4".parse::<u8>()` 같은 코드로 나이 부분을 `u8`로
+// 파싱해야 합니다.
 //
-// Steps:
-// 1. Split the given string on the commas present in it.
-// 2. If the split operation returns less or more than 2 elements, return the
-//    default of `Person`.
-// 3. Use the first element from the split operation as the name.
-// 4. If the name is empty, return the default of `Person`.
-// 5. Parse the second element from the split operation into a `u8` as the age.
-// 6. If parsing the age fails, return the default of `Person`.
+// 단계:
+// 1. 주어진 문자열을 쉼표로 나누세요.
+// 2. 나눈 결과가 2개보다 적거나 많으면 `Person`의 기본값을 반환하세요.
+// 3. 나눈 결과의 첫 번째 원소를 이름으로 사용하세요.
+// 4. 이름이 비어 있으면 `Person`의 기본값을 반환하세요.
+// 5. 두 번째 원소를 나이인 `u8`로 파싱하세요.
+// 6. 나이 파싱에 실패하면 `Person`의 기본값을 반환하세요.
 impl From<&str> for Person {
     fn from(s: &str) -> Self {}
 }
 
 fn main() {
-    // Use the `from` function.
+    // `from` 함수를 사용합니다.
     let p1 = Person::from("Mark,20");
     println!("{p1:?}");
 
-    // Since `From` is implemented for Person, we are able to use `Into`.
+    // Person에 `From`이 구현되어 있으므로 `Into`를 사용할 수 있습니다.
     let p2: Person = "Gerald,70".into();
     println!("{p2:?}");
 }

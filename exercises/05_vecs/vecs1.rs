@@ -1,15 +1,15 @@
 fn array_and_vec() -> ([i32; 4], Vec<i32>) {
-    let a = [10, 20, 30, 40]; // Array
+    let a = [10, 20, 30, 40]; // 배열
 
-    // TODO: Create a vector called `v` which contains the exact same elements as in the array `a`.
-    // Use the vector macro.
+    // TODO: 배열 `a`와 정확히 같은 원소를 갖는 `v` 벡터를 만드세요.
+    // 벡터 매크로를 사용하세요.
     // let v = ???;
 
     (a, v)
 }
 
 fn main() {
-    // You can optionally experiment here.
+    // 원한다면 여기서 코드를 실험해 보세요.
 }
 
 #[cfg(test)]

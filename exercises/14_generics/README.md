@@ -1,11 +1,11 @@
-# Generics
+# 제네릭
 
-Generics is the topic of generalizing types and functionalities to broader cases.
-This is extremely useful for reducing code duplication in many ways, but can call for some rather involved syntax.
-Namely, being generic requires taking great care to specify over which types a generic type is actually considered valid.
-The simplest and most common use of generics is for type parameters.
+제네릭은 타입과 기능을 더 넓은 경우에 적용할 수 있도록 일반화하는 주제입니다.
+여러 방식으로 코드 중복을 줄이는 데 매우 유용하지만 문법이 다소 복잡할 수 있습니다.
+특히 제네릭 타입이 실제로 어떤 타입에 대해 유효한지 세심하게 지정해야 합니다.
+제네릭의 가장 단순하고 흔한 용도는 타입 매개변수입니다.
 
-## Further information
+## 더 알아보기
 
-- [Generic Data Types](https://doc.rust-lang.org/book/ch10-01-syntax.html)
-- [Bounds](https://doc.rust-lang.org/rust-by-example/generics/bounds.html)
+- [제네릭 데이터 타입](https://doc.rust-kr.org/ch10-01-syntax.html)
+- [바운드](https://doc.rust-lang.org/rust-by-example/generics/bounds.html)

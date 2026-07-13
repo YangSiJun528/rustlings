@@ -1,6 +1,6 @@
 fn main() {
-    // TODO: Change the line below to fix the compiler error.
+    // TODO: 컴파일러 에러를 고치도록 아래 줄을 변경하세요.
     let x: i32;
 
-    println!("Number {x}");
+    println!("숫자 {x}");
 }

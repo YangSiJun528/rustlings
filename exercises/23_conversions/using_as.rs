@@ -1,10 +1,9 @@
-// Type casting in Rust is done via the usage of the `as` operator.
-// Note that the `as` operator is not only used when type casting. It also helps
-// with renaming imports.
+// Rust에서는 `as` 연산자로 타입 캐스팅을 합니다. `as` 연산자는 타입 캐스팅에만
+// 쓰이지 않으며 가져온 항목의 이름을 바꿀 때도 사용합니다.
 
 fn average(values: &[f64]) -> f64 {
     let total = values.iter().sum::<f64>();
-    // TODO: Make a conversion before dividing.
+    // TODO: 나누기 전에 변환하세요.
     total / values.len()
 }
 

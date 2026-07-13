@@ -1,37 +1,4 @@
-#[derive(Debug)]
-struct Point {
-    x: u64,
-    y: u64,
-}
-
-#[derive(Debug)]
-enum Message {
-    Resize { width: u64, height: u64 },
-    Move(Point),
-    Echo(String),
-    ChangeColor(u8, u8, u8),
-    Quit,
-}
-
-impl Message {
-    fn call(&self) {
-        println!("{self:?}");
-    }
-}
-
 fn main() {
-    let messages = [
-        Message::Resize {
-            width: 10,
-            height: 30,
-        },
-        Message::Move(Point { x: 10, y: 15 }),
-        Message::Echo(String::from("hello world")),
-        Message::ChangeColor(200, 255, 255),
-        Message::Quit,
-    ];
-
-    for message in &messages {
-        message.call();
-    }
+    // 이 해답 파일은 수정하지 마세요!
+    // 연습문제를 완료하면 내용이 자동으로 채워집니다.
 }

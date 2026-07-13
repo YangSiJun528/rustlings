@@ -1,6 +1,6 @@
-# Exercise to Book Chapter mapping
+# 연습문제와 책의 장 대응
 
-| Exercise               | Book Chapter        |
+| 연습문제               | 책의 장             |
 | ---------------------- | ------------------- |
 | variables              | §3.1                |
 | functions              | §3.3                |
@@ -23,5 +23,5 @@
 | smart_pointers         | §15, §16.3          |
 | threads                | §16.1-3             |
 | macros                 | §20.5               |
-| clippy                 | Appendix D          |
-| conversions            | n/a                 |
+| clippy                 | 부록 D              |
+| conversions            | 해당 없음           |

@@ -1,14 +1,13 @@
-// A list of scores (one per line) of a soccer match is given. Each line is of
-// the form "<team_1_name>,<team_2_name>,<team_1_goals>,<team_2_goals>"
-// Example: "England,France,4,2" (England scored 4 goals, France 2).
+// 축구 경기 점수 목록이 한 줄에 하나씩 주어집니다. 각 줄의 형식은
+// "<team_1_name>,<team_2_name>,<team_1_goals>,<team_2_goals>"입니다.
+// 예: "England,France,4,2"(잉글랜드가 4골, 프랑스가 2골을 넣었습니다.)
 //
-// You have to build a scores table containing the name of the team, the total
-// number of goals the team scored, and the total number of goals the team
-// conceded.
+// 팀 이름, 해당 팀이 넣은 총 득점, 해당 팀이 허용한 총 실점을 담은
+// 점수표를 만들어야 합니다.
 
 use std::collections::HashMap;
 
-// A structure to store the goal details of a team.
+// 팀의 득실점 상세 정보를 저장하는 구조체입니다.
 #[derive(Default)]
 struct TeamScores {
     goals_scored: u8,
@@ -16,28 +15,27 @@ struct TeamScores {
 }
 
 fn build_scores_table(results: &str) -> HashMap<&str, TeamScores> {
-    // The name of the team is the key and its associated struct is the value.
+    // 팀 이름이 키이고 연결된 구조체가 값입니다.
     let mut scores = HashMap::<&str, TeamScores>::new();
 
     for line in results.lines() {
         let mut split_iterator = line.split(',');
-        // NOTE: We use `unwrap` because we didn't deal with error handling yet.
+        // 참고: 아직 에러 처리를 배우지 않았으므로 `unwrap`을 사용합니다.
         let team_1_name = split_iterator.next().unwrap();
         let team_2_name = split_iterator.next().unwrap();
         let team_1_score: u8 = split_iterator.next().unwrap().parse().unwrap();
         let team_2_score: u8 = split_iterator.next().unwrap().parse().unwrap();
 
-        // TODO: Populate the scores table with the extracted details.
-        // Keep in mind that goals scored by team 1 will be the number of goals
-        // conceded by team 2. Similarly, goals scored by team 2 will be the
-        // number of goals conceded by team 1.
+        // TODO: 추출한 상세 정보로 점수표를 채우세요.
+        // 1번 팀의 득점은 2번 팀의 실점이고, 마찬가지로 2번 팀의 득점은
+        // 1번 팀의 실점이라는 점에 유의하세요.
     }
 
     scores
 }
 
 fn main() {
-    // You can optionally experiment here.
+    // 원한다면 여기서 코드를 실험해 보세요.
 }
 
 #[cfg(test)]

@@ -16,7 +16,7 @@ struct State {
     height: u64,
     position: Point,
     message: String,
-    // RGB color composed of red, green and blue.
+    // 빨강, 초록, 파랑으로 구성된 RGB 색상입니다.
     color: (u8, u8, u8),
     quit: bool,
 }
@@ -44,13 +44,13 @@ impl State {
     }
 
     fn process(&mut self, message: Message) {
-        // TODO: Create a match expression to process the different message
-        // variants using the methods defined above.
+        // TODO: 위에 정의된 메서드로 여러 메시지 배리언트를 처리하는
+        // match 표현식을 만드세요.
     }
 }
 
 fn main() {
-    // You can optionally experiment here.
+    // 원한다면 여기서 코드를 실험해 보세요.
 }
 
 #[cfg(test)]

@@ -1,5 +1,5 @@
 fn animal_habitat(animal: &str) -> &str {
-    // TODO: Fix the compiler error in the statement below.
+    // TODO: 아래 구문의 컴파일러 에러를 고치세요.
     let identifier = if animal == "crab" {
         1
     } else if animal == "gopher" {
@@ -10,7 +10,7 @@ fn animal_habitat(animal: &str) -> &str {
         "Unknown"
     };
 
-    // Don't change the expression below!
+    // 아래 표현식은 변경하지 마세요!
     if identifier == 1 {
         "Beach"
     } else if identifier == 2 {
@@ -23,10 +23,10 @@ fn animal_habitat(animal: &str) -> &str {
 }
 
 fn main() {
-    // You can optionally experiment here.
+    // 원한다면 여기서 코드를 실험해 보세요.
 }
 
-// Don't change the tests!
+// 테스트는 변경하지 마세요!
 #[cfg(test)]
 mod tests {
     use super::*;

@@ -1,35 +1,35 @@
 #[derive(Debug, PartialEq, Eq)]
 enum DivisionError {
-    // Example: 42 / 0
+    // 예: 42 / 0
     DivideByZero,
-    // Only case for `i64`: `i64::MIN / -1` because the result is `i64::MAX + 1`
+    // `i64`에서 유일한 경우: 결과가 `i64::MAX + 1`이 되는 `i64::MIN / -1`
     IntegerOverflow,
-    // Example: 5 / 2 = 2.5
+    // 예: 5 / 2 = 2.5
     NotDivisible,
 }
 
-// TODO: Calculate `a` divided by `b` if `a` is evenly divisible by `b`.
-// Otherwise, return a suitable error.
+// TODO: `a`가 `b`로 나누어떨어지면 `a`를 `b`로 나눈 값을 계산하세요.
+// 그렇지 않으면 적절한 에러를 반환하세요.
 fn divide(a: i64, b: i64) -> Result<i64, DivisionError> {
     todo!();
 }
 
-// TODO: Add the correct return type and complete the function body.
-// Desired output: `Ok([1, 11, 1426, 3])`
+// TODO: 올바른 반환 타입을 추가하고 함수 본문을 완성하세요.
+// 원하는 출력: `Ok([1, 11, 1426, 3])`
 fn result_with_list() {
     let numbers = [27, 297, 38502, 81];
     let division_results = numbers.into_iter().map(|n| divide(n, 27));
 }
 
-// TODO: Add the correct return type and complete the function body.
-// Desired output: `[Ok(1), Ok(11), Ok(1426), Ok(3)]`
+// TODO: 올바른 반환 타입을 추가하고 함수 본문을 완성하세요.
+// 원하는 출력: `[Ok(1), Ok(11), Ok(1426), Ok(3)]`
 fn list_of_results() {
     let numbers = [27, 297, 38502, 81];
     let division_results = numbers.into_iter().map(|n| divide(n, 27));
 }
 
 fn main() {
-    // You can optionally experiment here.
+    // 원한다면 여기서 코드를 실험해 보세요.
 }
 
 #[cfg(test)]

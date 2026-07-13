@@ -1,19 +1,21 @@
-# Traits
+# 트레이트
 
-A trait is a collection of methods.
+트레이트는 메서드의 모음입니다.
 
-Data types can implement traits. To do so, the methods making up the trait are defined for the data type. For example, the `String` data type implements the `From<&str>` trait. This allows a user to write `String::from("hello")`.
+데이터 타입은 트레이트를 구현할 수 있습니다. 그러려면 해당 데이터 타입에 트레이트를
+구성하는 메서드를 정의합니다. 예를 들어 `String` 데이터 타입은 `From<&str>` 트레이트를
+구현하므로 `String::from("hello")`라고 작성할 수 있습니다.
 
-In this way, traits are somewhat similar to Java interfaces and C++ abstract classes.
+이런 점에서 트레이트는 Java의 인터페이스나 C++의 추상 클래스와 비슷합니다.
 
-Some additional common Rust traits include:
+Rust에서 흔히 볼 수 있는 다른 트레이트는 다음과 같습니다.
 
-- `Clone` (the `clone` method)
-- `Display` (which allows formatted display via `{}`)
-- `Debug` (which allows formatted display via `{:?}`)
+- `Clone` (`clone` 메서드)
+- `Display` (`{}`를 이용한 서식 지정 표시 제공)
+- `Debug` (`{:?}`를 이용한 서식 지정 표시 제공)
 
-Because traits indicate shared behavior between data types, they are useful when writing generics.
+트레이트는 데이터 타입이 공유하는 동작을 나타내므로 제네릭을 작성할 때 유용합니다.
 
-## Further information
+## 더 알아보기
 
-- [Traits](https://doc.rust-lang.org/book/ch10-02-traits.html)
+- [트레이트로 공통된 동작을 정의하기](https://doc.rust-kr.org/ch10-02-traits.html)
