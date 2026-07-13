@@ -1,58 +1,43 @@
 # Rustlings 한국어 번역
 
-[Rustlings](https://github.com/rust-lang/rustlings) 연습문제의 한국어 번역
-저장소다. 실행기는 `cargo install rustlings`로 설치한 공식 버전을 사용한다.
+[Rustlings](https://github.com/rust-lang/rustlings) 연습문제를 한국어로 제공하는
+저장소다. 공식 실행기를 사용하며 번역할 때 코드와 테스트 동작을 보존한다.
 
-## 원칙
+## 대상
 
-- 안정 릴리스 단위로 동기화한다.
-- 현재 [한국어 Rust 문서](https://doc.rust-kr.org/)의 용어를 우선한다.
-- 코드와 테스트 의미를 보존한다.
-- 변경 출처, 사용 모델과 사람 검수 상태를 provenance에 기록한다.
+한국어로 Rustlings 연습문제를 풀려는 학습자를 위한 저장소다.
 
-## 작업
+## 필수 조건
 
-Codex에서는 범위에 따라 다음 스킬을 사용한다.
-
-```text
-$translate-rustlings-ko <파일 또는 주제>
-$run-rustlings-ko-goal <현재 안정 릴리스>에서 <목표 안정 릴리스>까지 동기화
-```
-
-번역 변경에는
-`.agents/skills/translate-rustlings-ko/assets/provenance.toml` 형식의 기록을
-추가하고 검증한다.
+- [Git](https://git-scm.com/downloads)
+- [Rust](https://www.rust-lang.org/tools/install)
+- 이 저장소의 `translation/upstream.toml`에 기록된 버전의 Rustlings 실행기
 
 ```bash
-python3 .agents/skills/translate-rustlings-ko/scripts/check_provenance.py \
-  translation/provenance/<기록>.toml
-rustlings dev check
+cargo install rustlings --version 6.5.0
 ```
 
-메타데이터를 변경했다면 `rustlings dev check` 전에 `rustlings dev update`를
-실행한다.
+## 시작하기
 
-## 업스트림 갱신
+1. 저장소를 복제한다.
 
-`main`은 번역 브랜치와 분리해 업스트림을 추적한다.
+   ```bash
+   git clone https://github.com/YangSiJun528/rustlings.git
+   cd rustlings
+   ```
 
-```bash
-git fetch upstream --tags
-git branch --force main upstream/main
-gh repo sync YangSiJun528/rustlings -b main
-```
+2. Rustlings를 실행한다.
 
-번역은 `translation/upstream.toml`의 현재 안정 릴리스부터 목표 안정 릴리스까지
-필요한 파일만 반영한다.
+   ```bash
+   rustlings
+   ```
 
-```bash
-CURRENT_REF=v6.5.0
-TARGET_REF=v6.6.0
-git diff --name-status -M "$CURRENT_REF" "$TARGET_REF" \
-  -- exercises solutions info.toml
-```
+## 관리 문서
 
-`upstream/main` 전체를 번역 브랜치에 병합하지 않는다. provenance와 저장소 검증이
-통과한 뒤에만 `translation/upstream.toml`을 갱신한다.
+- [번역 작업하기](docs/guide_translate.md)
+- [업스트림 변경 반영하기](docs/guide_sync_upstream.md)
+- [Community Exercises 안내](https://rustlings.rust-lang.org/community-exercises/)
 
-[Community Exercises 안내](https://rustlings.rust-lang.org/community-exercises/)
+## 라이선스
+
+원본 Rustlings와 동일한 [MIT 라이선스](LICENSE)를 따른다.

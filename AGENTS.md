@@ -11,6 +11,7 @@
   `.agents/skills/translate-rustlings-ko/SKILL.md`를 사용한다.
 - 사용자가 goal이나 완료 조건까지의 지속 실행을 명시한 경우에만
   `.agents/skills/run-rustlings-ko-goal/SKILL.md`도 사용한다.
+- 원본 저장소 `rust-lang/rustlings`의 MIT 라이선스와 저작권 고지를 보존한다.
 
 ## 번역
 
@@ -30,6 +31,7 @@
 
 ## 업스트림 동기화
 
+- 이 문서에서 업스트림은 원본 저장소 `rust-lang/rustlings`를 뜻한다.
 - `translation/upstream.toml`의 안정 릴리스부터 목표 안정 릴리스까지 비교한다.
 - 추가·수정·이름 변경·삭제를 구분하고 코드 변경과 자연어 변경을 따로 검토한다.
 - `upstream/main` 전체를 번역 브랜치에 병합하지 않는다.
@@ -37,9 +39,10 @@
 
 ## Provenance와 보안
 
-번역 파일을 변경하면 `translation/provenance/*.toml`에 다음을 기록한다.
+Provenance는 번역의 원문, 참고 자료와 작업 방식을 추적하는 기록이다. 번역 파일을
+변경하면 `translation/provenance/*.toml`에 다음을 기록한다.
 
-- 업스트림 from/to ref와 커밋
+- 현재·목표 안정 릴리스 참조(ref)와 커밋
 - 변경 파일과 참고 문서
 - 작업 방식, 제공자, 모델 ID 또는 `not-exposed`, 사용 표면
 - 사용한 스킬, 작업 시각, 사람 검수와 잠정 용어 상태
